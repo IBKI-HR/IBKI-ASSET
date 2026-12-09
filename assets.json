@@ -1,6 +1,6 @@
 {
   "app": "IBK연금보험 비품라벨 생성기",
-  "exportedAt": "2026-12-09T08:31:57.555Z",
+  "exportedAt": "2026-12-09T08:52:56.030Z",
   "queue": [
     {
       "id": "sample-1",
@@ -19,13 +19,13 @@
       "id": "sample-2",
       "code": "IBK-IT-2026-0001",
       "name": "업무용 노트북 (ThinkPad X1)",
-      "location": "본사 11층 IT운영실",
-      "dept": "IT운영팀",
+      "location": "17층",
+      "dept": "IT기획부",
       "date": "2026-02-10",
-      "user": "이지은 대리",
-      "serial": "PF4X9281",
-      "note": "3년 무상보증",
-      "history": "2026-02 신규지급",
+      "user": "원현아 계장",
+      "serial": "SN-2026-001",
+      "note": "",
+      "history": "2024-01 고객서비스부 홍길동 과장 \n2026-05 인사총무부 김길동 대리",
       "createdAt": "2026-02-10"
     },
     {
@@ -60,13 +60,13 @@
       "id": "sample-2",
       "code": "IBK-IT-2026-0001",
       "name": "업무용 노트북 (ThinkPad X1)",
-      "location": "본사 11층 IT운영실",
-      "dept": "IT운영팀",
+      "location": "17층",
+      "dept": "IT기획부",
       "date": "2026-02-10",
-      "user": "이지은 대리",
-      "serial": "PF4X9281",
-      "note": "3년 무상보증",
-      "history": "2026-02 신규지급",
+      "user": "원현아 계장",
+      "serial": "SN-2026-001",
+      "note": "",
+      "history": "2024-01 고객서비스부 홍길동 과장 \n2026-05 인사총무부 김길동 대리",
       "createdAt": "2026-02-10"
     },
     {
@@ -100,7 +100,7 @@
   "qrMode": "url",
   "urlType": "json",
   "excludeSensitive": true,
-  "baseUrl": "",
+  "baseUrl": "https://ibki-hr.github.io/IBKI-ASSET/ibk-asset-view.html",
   "displayFields": [
     "logo",
     "code",
